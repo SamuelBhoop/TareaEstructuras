@@ -1,0 +1,142 @@
+.empty-main {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 22px;
+    -fx-text-fill: #374151;
+}
+
+.empty-sub {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-text-fill: #9ca3af;
+}
+
+.tab-name {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #111827;
+}
+
+.tab-sep {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 22px;
+    -fx-text-fill: #d1d5db;
+}
+
+.tab-desc {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 20px;
+    -fx-text-fill: #6b7280;
+}
+
+.form-title {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #111827;
+}
+
+.form-hint {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 11px;
+    -fx-text-fill: #9ca3af;
+}
+
+.field {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #111827;
+    -fx-prompt-text-fill: #9ca3af;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 8 12;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI";
+}
+
+.field:focused {
+    -fx-border-color: #6366f1;
+    -fx-background-color: #fafafa;
+}
+
+.btn-main {
+    -fx-background-color: #111827;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI";
+    -fx-padding: 8 18;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.btn-main:hover {
+    -fx-background-color: #374151;
+}
+
+.btn-outline {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #374151;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI";
+    -fx-padding: 8 18;
+    -fx-background-radius: 4;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 4;
+    -fx-cursor: hand;
+}
+
+.btn-outline:hover {
+    -fx-background-color: #f9fafb;
+    -fx-border-color: #9ca3af;
+}
+
+.menu-panel {
+    -fx-background-color: #f9fafb;
+    -fx-border-color: transparent #e5e7eb transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.menu-title {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #374151;
+}
+
+.menu-hint {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 10px;
+    -fx-text-fill: #9ca3af;
+}
+
+.menu-row {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.menu-row-selected {
+    -fx-background-color: #ede9fe;
+    -fx-border-color: transparent transparent transparent #6366f1;
+    -fx-border-width: 0 0 0 3;
+    -fx-cursor: hand;
+}
+
+.row-label {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-text-fill: #6b7280;
+}
+
+.row-label-selected {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4f46e5;
+}
+
+.row-label-accent {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-text-fill: #6366f1;
+}
